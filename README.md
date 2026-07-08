@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a Computer Science graduate (MS, Johns Hopkins '26) working at the intersection of **deep learning, computer vision, and healthcare**. My research focuses on applying AI to surgical video analysis and medical imaging, and I care about building models that clinicians and users can actually trust.
+I'm Subhasri Vijay, a Computer Science graduate (MS, Johns Hopkins '26) working at the intersection of **deep learning, computer vision, and healthcare**. My research focuses on applying AI to surgical video analysis and medical imaging, and I care about building models that clinicians and users can actually trust.
 
 - 🔬 Currently interning at **Inflection Medicine**
 - 🧠 Research: Surgical skill assessment and vision foundation models for cataract surgery, published at **AUPO 2024, ISBI 2025, and MIDL 2025**
