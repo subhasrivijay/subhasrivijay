@@ -13,4 +13,4 @@ I'm Subhasri Vijay, a Computer Science graduate (MS, Johns Hopkins '26) working 
 - 💼 LinkedIn: [linkedin.com/in/subhasri-vijay](https://linkedin.com/in/subhasri-vijay)
 - 📧 subhasrivijay@gmail.com
 
-**Currently exploring:** Full-time roles in AI/ML engineering and Software Engineering — always happy to connect!
+**Currently exploring:** Full-time roles in AI/ML engineering and Software Engineering : always happy to connect!
